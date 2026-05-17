@@ -1,0 +1,96 @@
+{
+  "datasets": [
+    {
+      "id": "tech_articles",
+      "name": "Tech Articles",
+      "description": "Small 2D demo dataset for visualizing vector search metrics.",
+      "dimensions": 2,
+      "items": [
+        {
+          "id": "doc_001",
+          "title": "GPU laptop for AI workloads",
+          "content": "A guide to choosing laptops with powerful GPUs for machine learning and AI projects.",
+          "vector": [0.92, 0.78],
+          "metadata": {"category": "hardware", "difficulty": "beginner"}
+        },
+        {
+          "id": "doc_002",
+          "title": "Deep learning workstation",
+          "content": "How to build a workstation for training deep neural networks locally.",
+          "vector": [0.18, 0.82],
+          "metadata": {"category": "hardware", "difficulty": "intermediate"}
+        },
+        {
+          "id": "doc_003",
+          "title": "Machine learning course for beginners",
+          "content": "A beginner friendly introduction to supervised learning, features, and model evaluation.",
+          "vector": [0.88, -0.16],
+          "metadata": {"category": "education", "difficulty": "beginner"}
+        },
+        {
+          "id": "doc_004",
+          "title": "Budget laptop for students",
+          "content": "Laptop buying tips for students who need reliable performance at a low price.",
+          "vector": [-0.24, -0.82],
+          "metadata": {"category": "hardware", "difficulty": "beginner"}
+        },
+        {
+          "id": "doc_005",
+          "title": "TensorFlow performance guide",
+          "content": "Practical tips for optimizing TensorFlow input pipelines and GPU utilization.",
+          "vector": [-0.70, 0.16],
+          "metadata": {"category": "software", "difficulty": "advanced"}
+        },
+        {
+          "id": "doc_006",
+          "title": "How to build a PC for AI",
+          "content": "A component checklist for building a desktop computer for data science and AI work.",
+          "vector": [0.50, -0.88],
+          "metadata": {"category": "hardware", "difficulty": "intermediate"}
+        },
+        {
+          "id": "doc_007",
+          "title": "Vector database basics",
+          "content": "An introduction to vector databases, embeddings, approximate nearest neighbor search, and metadata filters.",
+          "vector": [-0.48, 0.80],
+          "metadata": {"category": "databases", "difficulty": "intermediate"}
+        },
+        {
+          "id": "doc_008",
+          "title": "Intro to React dashboards",
+          "content": "Build interactive dashboards using React components, charts, and clean state management.",
+          "vector": [-0.94, -0.44],
+          "metadata": {"category": "frontend", "difficulty": "beginner"}
+        },
+        {
+          "id": "doc_009",
+          "title": "Cooking pasta at home",
+          "content": "Simple tips for cooking pasta with fresh sauce and vegetables.",
+          "vector": [-1.18, 0.02],
+          "metadata": {"category": "lifestyle", "difficulty": "beginner"}
+        },
+        {
+          "id": "doc_010",
+          "title": "Travel packing checklist",
+          "content": "A checklist for packing efficiently before a short trip.",
+          "vector": [0.06, -1.08],
+          "metadata": {"category": "travel", "difficulty": "beginner"}
+        },
+        {
+          "id": "doc_011",
+          "title": "Data visualization with Python",
+          "content": "Use Python libraries to turn datasets into clear charts and exploratory visualizations.",
+          "vector": [-0.18, 1.22],
+          "metadata": {"category": "data", "difficulty": "intermediate"}
+        },
+        {
+          "id": "doc_012",
+          "title": "Cloud deployment checklist",
+          "content": "Checklist for deploying web applications with environment variables, logs, and health checks.",
+          "vector": [1.18, -0.96],
+          "metadata": {"category": "devops", "difficulty": "intermediate"}
+        }
+      ]
+    }
+  ]
+}
